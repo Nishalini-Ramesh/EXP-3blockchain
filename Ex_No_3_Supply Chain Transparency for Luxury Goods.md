@@ -57,6 +57,11 @@ Ownership is transferred at every checkpoint.
 
 Buyers can check the authenticity before purchasing.
 
+
+
+<img width="1917" height="1193" alt="Screenshot 2026-11-23 142848" src="https://github.com/user-attachments/assets/0d4fdd26-693e-4b52-8a20-7a5e2e976d08" />
+
+
 <img width="1916" height="1196" alt="Screenshot 2026-11-23 142935" src="https://github.com/user-attachments/assets/3ea637c4-5b11-4062-b088-f2be6173e908" />
 
 
