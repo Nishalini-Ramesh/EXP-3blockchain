@@ -60,8 +60,6 @@ Buyers can check the authenticity before purchasing.
 <img width="1916" height="1196" alt="Screenshot 2026-11-23 142935" src="https://github.com/user-attachments/assets/3ea637c4-5b11-4062-b088-f2be6173e908" />
 
 
-<img width="1917" height="1190" alt="Screenshot 2026-11-26 085734" src="https://github.com/user-attachments/assets/3026368d-2326-4bd7-a02c-d687744f1b2b" />
-
 
 # High-Level Overview:
 Helps prevent counterfeit luxury goods.
